@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParaBank Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Registration and Login Flow(failed)">
+    <classes>
+      <class name="com.parabank.tests.RegisterAndLoginTest">
+        <methods>
+          <include name="startTestNode"/>
+          <include name="tearDownSuite"/>
+          <include name="testLogout"/>
+          <include name="logResult"/>
+          <include name="testUserRegistration"/>
+          <include name="testLoginWithNewUser"/>
+          <include name="launchBrowser"/>
+          <include name="quitBrowser"/>
+          <include name="setupSuite"/>
+        </methods>
+      </class> <!-- com.parabank.tests.RegisterAndLoginTest -->
+    </classes>
+  </test> <!-- Registration and Login Flow(failed) -->
+</suite> <!-- Failed suite [ParaBank Automation Suite] -->

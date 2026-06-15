@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# Logs
+logs/
+*.log
+
+# Generated test artifacts
+test-output/screenshots/
+test-output/ExtentReport.html
+test-output/*.html
+test-output/*.xml
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
